@@ -1,0 +1,513 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portafolio profesional de Leonardo Sanchez, estudiante de Administración Tecnológica del ITM.">
+
+    <title>Leonardo Sanchez | Portafolio Profesional</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #e9f5ef;
+            color: #263449;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #064e3b;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #6ee7b7;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #6ee7b7;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #064e3b, #059669);
+            color: white;
+            padding: 90px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            margin-bottom: 10px;
+        }
+
+        .hero h3 {
+            color: #a7f3d0;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            color: #ecfdf5;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: #a7f3d0;
+            color: #064e3b;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        .download-container {
+            text-align: center;
+            padding: 30px 8%;
+            background: #d1fae5;
+        }
+
+        .download-btn {
+            background: #047857;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .download-btn:hover {
+            background: #064e3b;
+            transform: translateY(-2px);
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #064e3b;
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card h3 {
+            color: #047857;
+            margin-bottom: 12px;
+        }
+
+        .about p {
+            text-align: justify;
+            margin-bottom: 18px;
+        }
+
+        .institutional-profile {
+            border-left: 5px solid #059669;
+            padding: 15px 20px;
+            background: #ecfdf5;
+            border-radius: 5px;
+            margin-top: 20px;
+            text-align: justify;
+        }
+
+        .experience {
+            border-left: 4px solid #059669;
+            padding-left: 20px;
+        }
+
+        .experience h3 {
+            margin-bottom: 5px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #d1fae5;
+            color: #065f46;
+            padding: 7px 13px;
+            border-radius: 20px;
+            margin: 12px 5px 0 0;
+            font-size: 13px;
+        }
+
+        .contact-info p {
+            margin: 12px 0;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-info strong {
+            color: #047857;
+        }
+
+        .contact-info a:not(.btn) {
+            color: #047857;
+        }
+
+        footer {
+            background: #064e3b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        /* FORMATO PARA IMPRESIÓN Y PDF */
+
+        @media print {
+
+            @page {
+                size: A4;
+                margin: 1.5cm;
+            }
+
+            body {
+                background: white;
+                color: #263449;
+                font-size: 11pt;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            header {
+                background: #064e3b !important;
+                padding: 15px 5%;
+            }
+
+            nav,
+            .download-container,
+            .btn {
+                display: none !important;
+            }
+
+            .hero {
+                background: #064e3b !important;
+                padding: 35px 5%;
+                break-after: avoid;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            section {
+                padding: 25px 5%;
+            }
+
+            .section-title {
+                font-size: 22px;
+                margin-bottom: 18px;
+            }
+
+            .card {
+                box-shadow: none;
+                border: 1px solid #d1d5db;
+                padding: 20px;
+                break-inside: avoid;
+            }
+
+            .institutional-profile {
+                background: #ecfdf5 !important;
+            }
+
+            .tag {
+                background: #d1fae5 !important;
+            }
+
+            footer {
+                background: #064e3b !important;
+                padding: 15px;
+            }
+
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
+        }
+
+        @media (max-width: 650px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 12px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            section {
+                padding: 45px 6%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h2>Leonardo Sanchez</h2>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#perfil">Perfil</a>
+            <a href="#formacion">Formación</a>
+            <a href="#experiencia">Experiencia</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- PRESENTACIÓN -->
+    <section class="hero" id="inicio">
+
+        <h1>Leonardo Sanchez</h1>
+
+        <h3>Administrador Tecnológico</h3>
+
+        <p>
+            Estudiante de sexto semestre de Administración Tecnológica
+            en el Instituto Tecnológico Metropolitano (ITM), con experiencia
+            como analista de costos y presupuestos en Flamingo.
+        </p>
+
+        <a href="#contacto" class="btn">Contáctame</a>
+
+    </section>
+
+    <!-- BOTÓN DESCARGAR PDF -->
+    <div class="download-container">
+
+        <button class="download-btn" onclick="descargarPDF()">
+            ↓ Descargar portafolio en PDF
+        </button>
+
+        <p style="margin-top: 12px; color: #065f46;">
+            Descarga mi hoja de vida y perfil profesional en formato PDF.
+        </p>
+
+    </div>
+
+    <!-- PERFIL PROFESIONAL -->
+    <section id="perfil">
+
+        <h2 class="section-title">Perfil Profesional</h2>
+
+        <div class="card about">
+
+            <h3>Sobre mí</h3>
+
+            <p>
+                Soy estudiante de sexto semestre de Administración
+                Tecnológica en el Instituto Tecnológico Metropolitano (ITM).
+                Me caracterizo por mi interés en la gestión empresarial,
+                el análisis de información y los procesos administrativos.
+                Cuento con experiencia laboral como analista de costos
+                y presupuestos en Flamingo, donde he tenido acercamiento
+                a procesos relacionados con el control y análisis
+                presupuestal.
+            </p>
+
+            <h3>Perfil del Administrador Tecnológico del ITM</h3>
+
+            <div class="institutional-profile">
+
+                El Administrador Tecnológico del ITM es un ciudadano
+                global que cuenta con formación integral, con cualidades
+                éticas y de autonomía para su desarrollo profesional,
+                con capacidad para planear, organizar, dirigir, controlar
+                y evaluar los procesos de gestión del conocimiento,
+                tecnología e innovación, alineándolos con la estrategia
+                para el logro de los objetivos de las organizaciones
+                en las que interviene, lo cual le permite tomar
+                decisiones en contextos complejos, dinámicos e inciertos.
+
+            </div>
+
+            <span class="tag">Administración Tecnológica</span>
+            <span class="tag">Costos y presupuestos</span>
+            <span class="tag">Gestión empresarial</span>
+            <span class="tag">Innovación</span>
+            <span class="tag">Gestión del conocimiento</span>
+
+        </div>
+
+    </section>
+
+    <!-- FORMACIÓN ACADÉMICA -->
+    <section id="formacion">
+
+        <h2 class="section-title">Formación Académica</h2>
+
+        <div class="card">
+
+            <h3>Administración Tecnológica</h3>
+
+            <p>
+                <strong>Institución:</strong>
+                Instituto Tecnológico Metropolitano (ITM)
+            </p>
+
+            <p>
+                <strong>Estado:</strong> En formación
+            </p>
+
+            <p>
+                <strong>Semestre:</strong> Sexto semestre
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCIA LABORAL -->
+    <section id="experiencia">
+
+        <h2 class="section-title">Experiencia Laboral</h2>
+
+        <div class="card">
+
+            <div class="experience">
+
+                <h3>Analista de Costos y Presupuestos</h3>
+
+                <p><strong>Empresa:</strong> Flamingo</p>
+
+                <p>
+                    Experiencia en el área de costos y presupuestos,
+                    participando en actividades relacionadas con
+                    el análisis de información financiera y el
+                    seguimiento presupuestal.
+                </p>
+
+                <span class="tag">Análisis de costos</span>
+                <span class="tag">Presupuestos</span>
+                <span class="tag">Gestión administrativa</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- INFORMACIÓN DE CONTACTO -->
+    <section id="contacto">
+
+        <h2 class="section-title">Información de Contacto</h2>
+
+        <div class="card contact-info">
+
+            <p>
+                <strong>Nombre:</strong> Leonardo Sanchez
+            </p>
+
+            <p>
+                <strong>Documento:</strong> 1082865292
+            </p>
+
+            <p>
+                <strong>Edad:</strong> 21 años
+            </p>
+
+            <p>
+                <strong>Dirección:</strong> Cra 96 A CL 64G - 25
+            </p>
+
+            <p>
+                <strong>Correo electrónico:</strong>
+                <a href="mailto:leonardosanchez1117183@correo.itm.edu.co">
+                    leonardosanchez1117183@correo.itm.edu.co
+                </a>
+            </p>
+
+            <a class="btn"
+               href="mailto:leonardosanchez1117183@correo.itm.edu.co">
+                Enviar correo
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>© 2026 Leonardo Sanchez | Portafolio Profesional</p>
+
+        <p>
+            Estudiante de Administración Tecnológica - ITM
+        </p>
+
+    </footer>
+
+    <!-- FUNCIÓN PARA DESCARGAR / GUARDAR COMO PDF -->
+    <script>
+
+        function descargarPDF() {
+
+            document.title = "Portafolio_Leonardo_Sanchez";
+
+            window.print();
+
+        }
+
+    </script>
+
+</body>
+</html>
