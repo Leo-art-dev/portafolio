@@ -1,14 +1,19 @@
 
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio profesional de Leonardo Sanchez Lacera">
+
+    <meta name="description" content="Portafolio profesional de Leonardo Sanchez Lacera, estudiante de Administración Tecnológica del ITM.">
+
     <title>Leonardo Sanchez Lacera | Portafolio Profesional</title>
 
     <style>
+
+        /* CONFIGURACIÓN GENERAL */
+
         * {
             margin: 0;
             padding: 0;
@@ -25,6 +30,8 @@
             color: #263449;
             line-height: 1.7;
         }
+
+        /* ENCABEZADO */
 
         header {
             background: #075985;
@@ -43,13 +50,16 @@
         nav a {
             color: white;
             text-decoration: none;
-            margin-left: 22px;
+            margin-left: 18px;
             font-size: 14px;
+            transition: 0.3s;
         }
 
         nav a:hover {
             color: #bae6fd;
         }
+
+        /* PRESENTACIÓN PRINCIPAL */
 
         .hero {
             background: linear-gradient(135deg, #075985, #38bdf8);
@@ -70,7 +80,7 @@
         }
 
         .hero p {
-            max-width: 700px;
+            max-width: 750px;
             margin: auto;
             color: #f0f9ff;
         }
@@ -93,6 +103,8 @@
         .btn:hover {
             background: white;
         }
+
+        /* BOTÓN PDF */
 
         .download-container {
             text-align: center;
@@ -117,8 +129,11 @@
             transform: translateY(-2px);
         }
 
+        /* SECCIONES */
+
         section {
             padding: 65px 8%;
+            scroll-margin-top: 20px;
         }
 
         .section-title {
@@ -133,37 +148,48 @@
             padding: 30px;
             border-radius: 12px;
             box-shadow: 0 4px 18px rgba(0,0,0,0.07);
-            max-width: 900px;
+            max-width: 950px;
             margin: auto;
         }
 
         .card h3 {
             color: #0369a1;
-            margin-bottom: 12px;
+            margin-bottom: 15px;
         }
 
-        .about p {
+        .card p {
+            margin-bottom: 16px;
             text-align: justify;
-            margin-bottom: 18px;
+        }
+
+        /* ACERCA DE MÍ */
+
+        .about-text p {
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        .about-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* PERFIL PROFESIONAL */
+
+        .professional-profile p {
+            text-align: justify;
+            margin-bottom: 20px;
         }
 
         .institutional-profile {
             border-left: 5px solid #38bdf8;
-            padding: 15px 20px;
+            padding: 20px;
             background: #f0f9ff;
             border-radius: 5px;
             margin-top: 20px;
             text-align: justify;
         }
 
-        .experience {
-            border-left: 4px solid #38bdf8;
-            padding-left: 20px;
-        }
-
-        .experience h3 {
-            margin-bottom: 5px;
-        }
+        /* ETIQUETAS DE COMPETENCIAS */
 
         .tag {
             display: inline-block;
@@ -171,12 +197,77 @@
             color: #075985;
             padding: 7px 13px;
             border-radius: 20px;
-            margin: 12px 5px 0 0;
+            margin: 8px 5px 0 0;
             font-size: 13px;
         }
 
+        /* EXPERIENCIA LABORAL */
+
+        .experience {
+            border-left: 4px solid #38bdf8;
+            padding-left: 20px;
+        }
+
+        .experience h3 {
+            margin-bottom: 8px;
+        }
+
+        /* PROYECTOS */
+
+        .project-card {
+            border-left: 5px solid #38bdf8;
+            background: #f0f9ff;
+            padding: 22px;
+            border-radius: 7px;
+            margin-bottom: 25px;
+        }
+
+        .project-card:last-child {
+            margin-bottom: 0;
+        }
+
+        .project-card h3 {
+            color: #075985;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            text-align: justify;
+        }
+
+        /* REDES SOCIALES */
+
+        .social-container {
+            text-align: center;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #075985, #38bdf8);
+            color: white;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .social-link:hover {
+            transform: translateY(-3px);
+            background: #075985;
+        }
+
+        .instagram-icon {
+            font-size: 22px;
+        }
+
+        /* CONTACTO */
+
         .contact-info p {
             margin: 12px 0;
+            text-align: left;
             overflow-wrap: anywhere;
         }
 
@@ -188,6 +279,8 @@
             color: #0369a1;
         }
 
+        /* PIE DE PÁGINA */
+
         footer {
             background: #075985;
             color: white;
@@ -196,7 +289,58 @@
             font-size: 14px;
         }
 
+        footer p {
+            margin: 5px;
+        }
+
+        /* DISEÑO RESPONSIVE */
+
+        @media (max-width: 850px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+        }
+
+        @media (max-width: 650px) {
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero h3 {
+                font-size: 19px;
+            }
+
+            section {
+                padding: 45px 6%;
+            }
+
+            .section-title {
+                font-size: 25px;
+            }
+
+            .card {
+                padding: 22px;
+            }
+
+        }
+
+        /* CONFIGURACIÓN PARA DESCARGAR PDF */
+
         @media print {
+
             @page {
                 size: A4;
                 margin: 1.5cm;
@@ -205,7 +349,7 @@
             body {
                 background: white;
                 color: #263449;
-                font-size: 11pt;
+                font-size: 10.5pt;
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
             }
@@ -244,15 +388,20 @@
                 box-shadow: none;
                 border: 1px solid #d1d5db;
                 padding: 20px;
-                break-inside: avoid;
             }
 
-            .institutional-profile {
+            .institutional-profile,
+            .project-card {
                 background: #f0f9ff !important;
             }
 
             .tag {
                 background: #e0f2fe !important;
+            }
+
+            .social-link {
+                background: #075985 !important;
+                color: white !important;
             }
 
             footer {
@@ -262,52 +411,37 @@
 
             a {
                 text-decoration: none;
-                color: inherit;
             }
+
         }
 
-        @media (max-width: 650px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav {
-                text-align: center;
-            }
-
-            nav a {
-                margin: 0 7px;
-                font-size: 12px;
-            }
-
-            .hero h1 {
-                font-size: 32px;
-            }
-
-            section {
-                padding: 45px 6%;
-            }
-        }
     </style>
+
 </head>
 
 <body>
 
     <!-- ENCABEZADO -->
+
     <header>
+
         <h2>Leonardo Sanchez Lacera</h2>
 
         <nav>
             <a href="#inicio">Inicio</a>
-            <a href="#perfil">Perfil</a>
+            <a href="#acerca">Acerca de mí</a>
+            <a href="#perfil">Perfil profesional</a>
             <a href="#formacion">Formación</a>
             <a href="#experiencia">Experiencia</a>
+            <a href="#proyectos">Proyectos</a>
             <a href="#contacto">Contacto</a>
         </nav>
+
     </header>
 
-    <!-- PRESENTACIÓN -->
+
+    <!-- PRESENTACIÓN PRINCIPAL -->
+
     <section class="hero" id="inicio">
 
         <h1>Leonardo Sanchez Lacera</h1>
@@ -315,16 +449,19 @@
         <h3>Administrador Tecnológico</h3>
 
         <p>
-            Estudiante de sexto semestre de Administración Tecnológica
-            en el Instituto Tecnológico Metropolitano (ITM), con experiencia
-            como analista de costos y presupuestos en Flamingo.
+            Estudiante de Administración Tecnológica en el Instituto
+            Tecnológico Metropolitano (ITM), con interés en la
+            planeación estratégica, innovación organizacional,
+            gestión empresarial y transformación tecnológica.
         </p>
 
         <a href="#contacto" class="btn">Contáctame</a>
 
     </section>
 
-    <!-- BOTÓN DESCARGAR PDF -->
+
+    <!-- DESCARGA PDF -->
+
     <div class="download-container">
 
         <button class="download-btn" onclick="descargarPDF()">
@@ -332,56 +469,161 @@
         </button>
 
         <p style="margin-top: 12px; color: #075985;">
-            Descarga mi hoja de vida y perfil profesional en formato PDF.
+            Descarga mi portafolio profesional en formato PDF.
         </p>
 
     </div>
 
-    <!-- PERFIL PROFESIONAL -->
-    <section id="perfil">
 
-        <h2 class="section-title">Perfil Profesional</h2>
+    <!-- ACERCA DE MÍ -->
 
-        <div class="card about">
+    <section id="acerca">
 
-            <h3>Sobre mí</h3>
+        <h2 class="section-title">Acerca de mí</h2>
+
+        <div class="card about-text">
+
+            <h3>Mi historia y propósito profesional</h3>
 
             <p>
-                Soy estudiante de sexto semestre de Administración
-                Tecnológica en el Instituto Tecnológico Metropolitano (ITM).
-                Me caracterizo por mi interés en la gestión empresarial,
-                el análisis de información y los procesos administrativos.
-                Cuento con experiencia laboral como analista de costos
-                y presupuestos en Flamingo, donde he tenido acercamiento
-                a procesos relacionados con el control y análisis
-                presupuestal.
+                Soy un profesional en formación, apasionado por la
+                planeación estratégica, la innovación organizacional
+                y el uso efectivo de las herramientas digitales para
+                optimizar procesos. Actualmente curso la carrera
+                profesional de Administración Tecnológica en el
+                Instituto Tecnológico Metropolitano (ITM) en Medellín,
+                fortaleciendo mis conocimientos en gestión empresarial,
+                análisis de escenarios futuros y soluciones tecnológicas
+                orientadas al crecimiento y la competitividad.
             </p>
 
-            <h3>Perfil del Administrador Tecnológico del ITM</h3>
+            <p>
+                A lo largo de mi formación y proyectos aplicados he
+                desarrollado competencias en prospectiva estratégica,
+                análisis de variables y resolución metódica de problemas,
+                abordando retos complejos para estructurar planes de
+                acción claros y fundamentados. Asimismo, cuento con una
+                sólida afinidad práctica con el entorno digital, la
+                personalización de sistemas de trabajo y la mejora
+                continua de flujos operativos.
+            </p>
 
-            <div class="institutional-profile">
-                El Administrador Tecnológico del ITM es un ciudadano
-                global que cuenta con formación integral, con cualidades
-                éticas y de autonomía para su desarrollo profesional,
-                con capacidad para planear, organizar, dirigir, controlar
-                y evaluar los procesos de gestión del conocimiento,
-                tecnología e innovación, alineándolos con la estrategia
-                para el logro de los objetivos de las organizaciones
-                en las que interviene, lo cual le permite tomar
-                decisiones en contextos complejos, dinámicos e inciertos.
-            </div>
+            <p>
+                Me caracterizo por mi pensamiento estructurado,
+                capacidad analítica, atención al detalle y habilidad
+                para transformar ideas y datos en decisiones concretas
+                que generen valor. Creo firmemente en la comunicación
+                clara, el respeto mutuo y el bienestar de los equipos
+                como pilares esenciales para el éxito, entendiendo la
+                tecnología como un medio clave para potenciar el
+                talento humano y facilitar el trabajo colaborativo.
+            </p>
 
-            <span class="tag">Administración Tecnológica</span>
-            <span class="tag">Costos y presupuestos</span>
-            <span class="tag">Gestión empresarial</span>
-            <span class="tag">Innovación</span>
-            <span class="tag">Gestión del conocimiento</span>
+            <p>
+                Mi propósito es continuar creciendo profesionalmente,
+                aportar soluciones prácticas e innovadoras y conectar
+                la estrategia, la gestión y la tecnología para generar
+                resultados sostenibles.
+            </p>
 
         </div>
 
     </section>
 
+
+    <!-- PERFIL PROFESIONAL -->
+
+    <section id="perfil">
+
+        <h2 class="section-title">Perfil Profesional</h2>
+
+        <div class="card professional-profile">
+
+            <h3>Mi perfil como Administrador Tecnológico</h3>
+
+            <p>
+                Estudiante de Administración Tecnológica en el
+                Instituto Tecnológico Metropolitano (ITM) en Medellín,
+                con sólida formación en planeación estratégica,
+                gestión organizacional y optimización de procesos
+                apoyados en herramientas digitales.
+            </p>
+
+            <p>
+                Cuento con experiencia en proyectos aplicados de
+                prospectiva estratégica, análisis de escenarios
+                futuros, estructuración de variables y resolución
+                metódica de problemas, orientados a transformar
+                información compleja en planes de acción claros,
+                viables y fundamentados para la toma de decisiones.
+            </p>
+
+            <p>
+                Me destaco por mi pensamiento analítico y estructurado,
+                comunicación efectiva, atención al detalle,
+                adaptabilidad y enfoque en el respeto mutuo y el
+                bienestar organizacional. Poseo conocimientos en
+                metodologías de análisis estratégico (ejes de Schwartz,
+                análisis morfológico, Ábaco de Regnier y Rueda de
+                Futuros), gestión de herramientas digitales, entornos
+                colaborativos y manejo de herramientas ofimáticas
+                (Excel, Word y PowerPoint) para el análisis,
+                seguimiento y organización de información.
+            </p>
+
+            <p>
+                Busco integrar mis conocimientos administrativos,
+                visión estratégica y formación tecnológica para
+                contribuir a la optimización de procesos, la toma
+                de decisiones basada en datos, el fortalecimiento
+                de equipos colaborativos y la transformación
+                organizacional, aportando valor a través de la
+                innovación, el aprendizaje continuo y la gestión
+                estratégica.
+            </p>
+
+            <h3>Perfil del Administrador Tecnológico del ITM</h3>
+
+            <div class="institutional-profile">
+
+                El Administrador Tecnológico del ITM es un ciudadano
+                global que cuenta con formación integral, con
+                cualidades éticas y de autonomía para su desarrollo
+                profesional, con capacidad para planear, organizar,
+                dirigir, controlar y evaluar los procesos de gestión
+                del conocimiento, tecnología e innovación,
+                alineándolos con la estrategia para el logro de
+                los objetivos de las organizaciones en las que
+                interviene, lo cual le permite tomar decisiones
+                en contextos complejos, dinámicos e inciertos.
+
+            </div>
+
+            <h3 style="margin-top: 25px;">
+                Competencias y conocimientos
+            </h3>
+
+            <span class="tag">Planeación estratégica</span>
+            <span class="tag">Prospectiva estratégica</span>
+            <span class="tag">Análisis de escenarios</span>
+            <span class="tag">Ejes de Schwartz</span>
+            <span class="tag">Análisis morfológico</span>
+            <span class="tag">Ábaco de Regnier</span>
+            <span class="tag">Rueda de Futuros</span>
+            <span class="tag">Excel</span>
+            <span class="tag">Word</span>
+            <span class="tag">PowerPoint</span>
+            <span class="tag">Innovación organizacional</span>
+            <span class="tag">Gestión tecnológica</span>
+            <span class="tag">Mejora continua</span>
+
+        </div>
+
+    </section>
+
+
     <!-- FORMACIÓN ACADÉMICA -->
+
     <section id="formacion">
 
         <h2 class="section-title">Formación Académica</h2>
@@ -395,15 +637,25 @@
                 Instituto Tecnológico Metropolitano (ITM)
             </p>
 
-            <p><strong>Estado:</strong> En formación</p>
+            <p>
+                <strong>Ubicación:</strong> Medellín, Colombia
+            </p>
 
-            <p><strong>Semestre:</strong> Sexto semestre</p>
+            <p>
+                <strong>Estado:</strong> En formación
+            </p>
+
+            <p>
+                <strong>Semestre:</strong> Sexto semestre
+            </p>
 
         </div>
 
     </section>
 
+
     <!-- EXPERIENCIA LABORAL -->
+
     <section id="experiencia">
 
         <h2 class="section-title">Experiencia Laboral</h2>
@@ -414,7 +666,9 @@
 
                 <h3>Analista de Costos y Presupuestos</h3>
 
-                <p><strong>Empresa:</strong> Flamingo</p>
+                <p>
+                    <strong>Empresa:</strong> Flamingo
+                </p>
 
                 <p>
                     Experiencia en el área de costos y presupuestos,
@@ -433,7 +687,106 @@
 
     </section>
 
+
+    <!-- PROYECTOS PRESENTES Y FUTUROS -->
+
+    <section id="proyectos">
+
+        <h2 class="section-title">Proyectos Presentes y Futuros</h2>
+
+        <div class="card">
+
+            <!-- PRESENTE -->
+
+            <div class="project-card">
+
+                <h3>
+                    Presente | Consolidando mi perfil estratégico
+                    y tecnológico
+                </h3>
+
+                <p>
+                    Actualmente enfoco mis esfuerzos en culminar
+                    mi carrera profesional en Administración
+                    Tecnológica en el ITM, fortaleciendo mis
+                    competencias en planeación estratégica,
+                    prospectiva organizacional, análisis de
+                    escenarios y optimización de procesos mediante
+                    herramientas digitales. Busco aplicar estos
+                    conocimientos en retos reales y entornos
+                    colaborativos que me permitan transformar
+                    el análisis estructurado en soluciones
+                    prácticas, generar impacto medible y aportar
+                    valor continuo a las organizaciones.
+                </p>
+
+            </div>
+
+            <!-- FUTURO -->
+
+            <div class="project-card">
+
+                <h3>
+                    Futuro | Innovación, estrategia y soluciones
+                    sostenibles
+                </h3>
+
+                <p>
+                    Mi visión a futuro es liderar e impulsar
+                    proyectos propios y organizacionales donde
+                    la estrategia empresarial y la tecnología
+                    trabajen en conjunto para resolver problemas
+                    reales y crear oportunidades de crecimiento
+                    sostenible. Aspiro a materializar ideas
+                    innovadoras mediante una gestión metódica,
+                    ética y centrada en el bienestar de las personas,
+                    convirtiendo el conocimiento y la visión de
+                    futuro en iniciativas que generen valor,
+                    eficiencia y desarrollo en distintos sectores.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REDES SOCIALES -->
+
+    <section id="redes">
+
+        <h2 class="section-title">Redes Sociales</h2>
+
+        <div class="card social-container">
+
+            <h3>Conectemos en Instagram</h3>
+
+            <p>
+                Puedes conocer más sobre mí y seguir mi actividad
+                a través de mi perfil de Instagram.
+            </p>
+
+            <a
+                href="https://www.instagram.com/leoo_san23/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Visitar mi perfil de Instagram"
+            >
+
+                <span class="instagram-icon">◎</span>
+                @leoo_san23
+
+            </a>
+
+        </div>
+
+    </section>
+
+
     <!-- INFORMACIÓN DE CONTACTO -->
+
     <section id="contacto">
 
         <h2 class="section-title">Información de Contacto</h2>
@@ -441,30 +794,49 @@
         <div class="card contact-info">
 
             <p>
-                <strong>Nombre:</strong> Leonardo Sanchez Lacera
+                <strong>Nombre:</strong>
+                Leonardo Sanchez Lacera
             </p>
 
             <p>
-                <strong>Documento:</strong> 1082865292
+                <strong>Documento:</strong>
+                1082865292
             </p>
 
             <p>
-                <strong>Edad:</strong> 21 años
+                <strong>Edad:</strong>
+                21 años
             </p>
 
             <p>
-                <strong>Dirección:</strong> Cra 96 A CL 64G - 25
+                <strong>Dirección:</strong>
+                Cra 96 A CL 64G - 25
             </p>
 
             <p>
                 <strong>Correo electrónico:</strong>
+
                 <a href="mailto:leonardosanchez1117183@correo.itm.edu.co">
                     leonardosanchez1117183@correo.itm.edu.co
                 </a>
             </p>
 
-            <a class="btn"
-               href="mailto:leonardosanchez1117183@correo.itm.edu.co">
+            <p>
+                <strong>Instagram:</strong>
+
+                <a
+                    href="https://www.instagram.com/leoo_san23/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    @leoo_san23
+                </a>
+            </p>
+
+            <a
+                class="btn"
+                href="mailto:leonardosanchez1117183@correo.itm.edu.co"
+            >
                 Enviar correo
             </a>
 
@@ -472,25 +844,41 @@
 
     </section>
 
+
     <!-- PIE DE PÁGINA -->
+
     <footer>
 
-        <p>© 2026 Leonardo Sanchez Lacera | Portafolio Profesional</p>
+        <p>
+            © 2026 Leonardo Sanchez Lacera |
+            Portafolio Profesional
+        </p>
 
         <p>
             Estudiante de Administración Tecnológica - ITM
         </p>
 
+        <p>
+            Medellín, Colombia
+        </p>
+
     </footer>
 
-    <!-- FUNCIÓN PARA GUARDAR COMO PDF -->
+
+    <!-- FUNCIÓN PARA DESCARGAR PDF -->
+
     <script>
+
         function descargarPDF() {
+
             document.title = "Portafolio_Leonardo_Sanchez_Lacera";
+
             window.print();
+
         }
+
     </script>
 
 </body>
-</html>
 
+</html>
